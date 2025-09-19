@@ -3,7 +3,19 @@
   "WorkspaceRootPath": "C:\\Users\\steve\\OneDrive\\Desktop\\Assignment2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FBE9826D-EE14-454B-967D-45EFA93D8D93}|Assignment2\\Assignment2.csproj|c:\\users\\steve\\onedrive\\desktop\\assignment2\\assignment2\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FBE9826D-EE14-454B-967D-45EFA93D8D93}|Assignment2\\Assignment2.csproj|C:\\Users\\steve\\OneDrive\\Desktop\\Assignment2\\assignment2\\preferredcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE9826D-EE14-454B-967D-45EFA93D8D93}|Assignment2\\Assignment2.csproj|solutionrelative:assignment2\\preferredcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE9826D-EE14-454B-967D-45EFA93D8D93}|Assignment2\\Assignment2.csproj|c:\\users\\steve\\onedrive\\desktop\\assignment2\\assignment2\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE9826D-EE14-454B-967D-45EFA93D8D93}|Assignment2\\Assignment2.csproj|solutionrelative:assignment2\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE9826D-EE14-454B-967D-45EFA93D8D93}|Assignment2\\Assignment2.csproj|C:\\Users\\steve\\OneDrive\\Desktop\\Assignment2\\assignment2\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE9826D-EE14-454B-967D-45EFA93D8D93}|Assignment2\\Assignment2.csproj|solutionrelative:assignment2\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE9826D-EE14-454B-967D-45EFA93D8D93}|Assignment2\\Assignment2.csproj|C:\\Users\\steve\\OneDrive\\Desktop\\Assignment2\\assignment2\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FBE9826D-EE14-454B-967D-45EFA93D8D93}|Assignment2\\Assignment2.csproj|solutionrelative:assignment2\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -19,14 +31,53 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "PreferredCustomer.cs",
+              "DocumentMoniker": "C:\\Users\\steve\\OneDrive\\Desktop\\Assignment2\\Assignment2\\PreferredCustomer.cs",
+              "RelativeDocumentMoniker": "Assignment2\\PreferredCustomer.cs",
+              "ToolTip": "C:\\Users\\steve\\OneDrive\\Desktop\\Assignment2\\Assignment2\\PreferredCustomer.cs",
+              "RelativeToolTip": "Assignment2\\PreferredCustomer.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwDsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T03:25:21.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\steve\\OneDrive\\Desktop\\Assignment2\\Assignment2\\Customer.cs",
+              "RelativeDocumentMoniker": "Assignment2\\Customer.cs",
+              "ToolTip": "C:\\Users\\steve\\OneDrive\\Desktop\\Assignment2\\Assignment2\\Customer.cs",
+              "RelativeToolTip": "Assignment2\\Customer.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwCcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T00:18:31.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Person.cs",
               "DocumentMoniker": "C:\\Users\\steve\\OneDrive\\Desktop\\Assignment2\\Assignment2\\Person.cs",
               "RelativeDocumentMoniker": "Assignment2\\Person.cs",
               "ToolTip": "C:\\Users\\steve\\OneDrive\\Desktop\\Assignment2\\Assignment2\\Person.cs",
               "RelativeToolTip": "Assignment2\\Person.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-13T21:41:27.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Driver.cs",
+              "DocumentMoniker": "C:\\Users\\steve\\OneDrive\\Desktop\\Assignment2\\Assignment2\\Driver.cs",
+              "RelativeDocumentMoniker": "Assignment2\\Driver.cs",
+              "ToolTip": "C:\\Users\\steve\\OneDrive\\Desktop\\Assignment2\\Assignment2\\Driver.cs",
+              "RelativeToolTip": "Assignment2\\Driver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T23:57:10.232Z",
               "EditorCaption": ""
             }
           ]
