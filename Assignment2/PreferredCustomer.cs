@@ -78,7 +78,7 @@ namespace Assignment2
             drawLine();
             Console.WriteLine($"| {"Mailing list",-15} | {(MailingList ? "Yes" : "No"),-49} |");
             drawLine();
-            Console.WriteLine($"| {"Purchase Amount",-15} | {("$" + PurchasesAmount),49} |");
+            Console.WriteLine($"| {"Purchase Amount",-15} | {(PurchasesAmount),49 :C} |");
             drawLine();
             Console.WriteLine($"| {"Discount Level",-15} | {(DiscountLevel + "%"),49} |");
             drawLine();
